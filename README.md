@@ -2,6 +2,8 @@
 
 Development sandbox environment for [IMW Industries](https://imw.ca) website redesign and prototyping.
 
+**GitHub:** [GaryGhagIMW/IMW-WEB-Private-REPO-Sync](https://github.com/GaryGhagIMW/IMW-WEB-Private-REPO-Sync) · Branch: `dev`
+
 ## Repository Structure
 
 ```
