@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact — IMW Industries</title>
+<link rel="stylesheet" href="css/styles.css">
+  <link rel="icon" href="assets/imw-logo-blue.png" type="image/png">
+</head>
+<body>
+
+  <nav class="nav">
+    <div class="container nav__inner">
+      <a href="index.html" class="nav__logo"><img src="assets/imw-logo-white.png" alt="IMW Industries"></a>
+      <div class="nav__links">
+        <a href="history.html">History</a>
+        <a href="present.html">Present</a>
+        <a href="future.html">Future</a>
+        <a href="solutions.html">Solutions</a>
+        <a href="case-studies.html">Case Studies</a>
+        <a href="strengths.html">Strengths</a>
+        <a href="contact.html" class="nav__cta">Contact Us</a>
+      </div>
+      <button class="nav__toggle" aria-label="Toggle menu"><span></span><span></span><span></span></button>
+    </div>
+  </nav>
+
+  <header class="page-hero">
+    <div class="container">
+      <div class="section__label">Get in Touch</div>
+      <h1>We Look Forward to Hearing From You</h1>
+      <p>Contact us for inquiries or to learn more about our technical solutions in CNG, RNG and Hydrogen compression.</p>
+    </div>
+  </header>
+
+  <section class="section">
+    <div class="container split">
+      <div class="fade-in">
+        <h2 class="section__title" style="text-align:left; font-size:1.5rem;">IMW Industries Ltd.</h2>
+        <p style="color:var(--color-text-muted); margin:16px 0 32px;">
+          Unit #610 – 44688 South Sumas Road<br>
+          Chilliwack, BC, V2R 5M3<br>
+          Canada
+        </p>
+        <p style="margin-bottom:8px;"><strong>Phone:</strong> <a href="tel:+16047959491" style="color:var(--color-accent);">+1 (604) 795 9491</a></p>
+        <p style="margin-bottom:32px;"><strong>Aftermarket:</strong> <a href="mailto:aftermarket.support@imw.ca" style="color:var(--color-accent);">aftermarket.support@imw.ca</a></p>
+
+        <div class="card" style="margin-top:24px;">
+          <h3 style="font-size:1rem; margin-bottom:8px;">Customer Support</h3>
+          <p style="font-size:14px;">Our aftermarket team is available to provide assistance and solve any technical issue. We respond promptly to help resolve your issue.</p>
+        </div>
+
+        <div style="margin-top:24px;">
+          <a href="https://www.linkedin.com/company/imw-industries/" target="_blank" rel="noopener" class="btn btn--ghost" style="font-size:14px;">LinkedIn →</a>
+        </div>
+      </div>
+
+      <div class="fade-in">
+        <h2 class="section__title" style="text-align:left; font-size:1.5rem; margin-bottom:24px;">Taking the First Leap</h2>
+        <p style="color:var(--color-text-muted); font-size:14px; margin-bottom:24px;">Fill out the form below and we'll get back to you soon.</p>
+        <form class="form-grid" onsubmit="event.preventDefault(); alert('Form submission is disabled in the dev sandbox. Connect to WordPress backend for production forms.');">
+          <div class="form-group">
+            <label for="name">Full Name</label>
+            <input type="text" id="name" name="name" required>
+          </div>
+          <div class="form-group">
+            <label for="company">Company</label>
+            <input type="text" id="company" name="company">
+          </div>
+          <div class="form-group">
+            <label for="industry">Industry</label>
+            <select id="industry" name="industry">
+              <option value="">Select...</option>
+              <option>Commercial Fleet</option>
+              <option>Transit</option>
+              <option>Refuse / Waste</option>
+              <option>Virtual Pipeline</option>
+              <option>Heavy Duty Trucking</option>
+              <option>RNG / Biogas</option>
+              <option>Hydrogen</option>
+              <option>Data Center Power</option>
+              <option>Other</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="title">Job Title</label>
+            <input type="text" id="title" name="title">
+          </div>
+          <div class="form-group">
+            <label for="email">Email Address</label>
+            <input type="email" id="email" name="email" required>
+          </div>
+          <div class="form-group">
+            <label for="phone">Phone Number</label>
+            <input type="tel" id="phone" name="phone">
+          </div>
+          <div class="form-group form-group--full">
+            <label for="message">Your Message</label>
+            <textarea id="message" name="message" required></textarea>
+          </div>
+          <div class="form-group form-group--full">
+            <button type="submit" class="btn btn--primary" style="width:100%; justify-content:center;">Send Message →</button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__bottom" style="border:none; padding-top:0;">
+        <span>&copy; 2026 IMW Industries Ltd.</span>
+        <span class="footer__dev-badge">⚡ Dev Sandbox — IMW666</span>
+      </div>
+    </div>
+  </footer>
+  <script src="js/main.js"></script>
+</body>
+</html>
