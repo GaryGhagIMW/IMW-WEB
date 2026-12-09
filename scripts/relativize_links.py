@@ -20,7 +20,9 @@ ATTR = re.compile(
     re.I,
 )
 CSS_URL = re.compile(r"""url\(\s*(?P<q>["']?)(?P<url>/[^"'#?)]*)(?P<rest>[^)"']*)(?P=q)\s*\)""", re.I)
-ESCAPED = re.compile(r"""(?P<url>\\/(?:wp-content|wp-includes)\\/[^"'\\\s]*)""")
+ESCAPED = re.compile(
+    r"""(?<=["'])(?P<url>\\/(?:wp-content|wp-includes)(?:\\/[^"'\\]+)+)"""
+)
 
 
 def is_local(url_path: str) -> bool:
@@ -63,7 +65,7 @@ def rewrite_text(text: str, file: Path) -> str:
 
     def css_sub(match: re.Match) -> str:
         url = match.group("url")
-        if not is_local(url):
+        if "\\" in url or not is_local(url):
             return match.group(0)
         quote = match.group("q") or ""
         return f"url({quote}{to_relative(file, url)}{match.group('rest')}{quote})"
