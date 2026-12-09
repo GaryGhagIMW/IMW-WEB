@@ -3,7 +3,7 @@ const path = require('path');
 
 const PORT = process.env.PORT || 3080;
 const HOST = '0.0.0.0';
-const SITE_ROOT = path.join(__dirname, '..', 'dev-site');
+const SITE_ROOT = path.join(__dirname, '..', 'www');
 
 const app = express();
 

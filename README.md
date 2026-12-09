@@ -1,8 +1,16 @@
-# IMW Web — Dev Sandbox Repository
+# IMW Web
 
-Development sandbox environment for [IMW Industries](https://imw.ca) website redesign and prototyping.
+Exact static copy of [imw.ca](https://imw.ca), ready to become the production site on GitHub Pages when DNS is pointed here.
 
-**GitHub:** [GaryGhagIMW/IMW-WEB-Private-REPO-Sync](https://github.com/GaryGhagIMW/IMW-WEB-Private-REPO-Sync) · Branch: `dev`
+**GitHub:** [GaryGhagIMW/IMW-WEB-Private-REPO-Sync](https://github.com/GaryGhagIMW/IMW-WEB-Private-REPO-Sync)
+
+| Path | What it is |
+|------|------------|
+| `www/` | 1:1 static mirror of the live WordPress site. This is what local and GitHub Pages serve. |
+| `dev-site/` | Earlier redesign sandbox. Not the production site. |
+| `docs/production-dns.md` | DNS records and GitHub Pages cutover steps. |
+
+The WordPress export XML is a content backup. It cannot render the site by itself. `www/` is the rendered copy: pages, Elementor theme files, CSS, JavaScript, images, and fonts.
 
 ## Repository Structure
 

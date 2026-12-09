@@ -1,0 +1,10 @@
+files: 357
+failed: 6
+
+FAILED
+https://imw.ca/wp-content/themes/archub/assets/ :: HTTP Error 404: Not Found
+https://imw.ca/wp-content/uploads/2022/12/Senza-titolo-400-&times;-400-px-300x300.png :: HTTP Error 404: Not Found
+https://imw.ca/wp-content/uploads/2022/12/Senza-titolo-400-&times;-400-px-320x320.png :: HTTP Error 404: Not Found
+https://imw.ca/wp-content/uploads/2022/12/Senza-titolo-400-&times;-400-px.png :: HTTP Error 404: Not Found
+https://imw.ca/wp-content/uploads/2022/12/Senza-titolo-400-&times;-400-px-150x150.png :: HTTP Error 404: Not Found
+https://imw.ca/wp-content/uploads/2026/08/imw-canada-2.png :: HTTP Error 404: Not Found
