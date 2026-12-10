@@ -2,7 +2,7 @@
 
 Exact static copy of [imw.ca](https://imw.ca), ready to become the production site on GitHub Pages when DNS is pointed here.
 
-**GitHub:** [GaryGhagIMW/IMW-WEB-Private-REPO-Sync](https://github.com/GaryGhagIMW/IMW-WEB-Private-REPO-Sync)
+**GitHub:** [GaryGhagIMW/IMW-WEB](https://github.com/GaryGhagIMW/IMW-WEB)
 
 | Path | What it is |
 |------|------------|

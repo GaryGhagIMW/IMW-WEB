@@ -4,7 +4,7 @@
 
 | Item | Value |
 |------|-------|
-| **Remote** | https://github.com/GaryGhagIMW/IMW-WEB-Private-REPO-Sync |
+| **Remote** | https://github.com/GaryGhagIMW/IMW-WEB |
 | **Dev branch** | `dev` — local HTML/CSS sandbox (`dev-site/`) |
 | **Production branch** | `main` — reserved for WordPress/Elementor sync (future) |
 
@@ -34,7 +34,7 @@ git push origin dev
 ## First-Time Setup (new machine)
 
 ```powershell
-git clone -b dev https://github.com/GaryGhagIMW/IMW-WEB-Private-REPO-Sync.git "IMW Web"
+git clone -b dev https://github.com/GaryGhagIMW/IMW-WEB.git "IMW Web"
 cd "IMW Web"
 cd server
 npm install

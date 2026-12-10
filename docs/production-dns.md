@@ -27,7 +27,7 @@ GitHub Actions workflow `.github/workflows/pages.yml` deploys the `www/` folder.
 
 The site also stays available on the project URL before DNS cutover:
 
-`https://garyghagimw.github.io/IMW-WEB-Private-REPO-Sync/`
+`https://garyghagimw.github.io/IMW-WEB/`
 
 Root-relative asset paths (`/wp-content/...`) only resolve correctly on a custom domain that serves this site at the domain root. Use the local server or the custom domain to review the copy. The `github.io` project URL prefixes the repo name and will break those paths.
 
